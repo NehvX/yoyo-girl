@@ -1,0 +1,109 @@
+/* page */
+body {
+  margin: 0;
+  background-color: #222222;
+  font-family: Arial, sans-serif;
+  color: white;
+}
+
+/* box that holds the canvas and the screens */
+#game {
+  position: relative;
+  width: 800px;
+  height: 600px;
+  margin: 0 auto;
+}
+
+canvas {
+  display: block;
+  background-color: #2f4f2f;
+}
+
+/* menu screens that sit on top of the canvas */
+.screen {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 800px;
+  height: 600px;
+  background-color: rgba(0, 0, 0, 0.8);
+  text-align: center;
+  display: none;
+}
+
+h1 {
+  font-size: 64px;
+  margin-top: 170px;
+  color: #ff69b4;
+}
+
+h2 {
+  font-size: 36px;
+  margin-top: 60px;
+}
+
+p {
+  font-size: 18px;
+  margin: 10px 60px;
+}
+
+button {
+  font-size: 22px;
+  padding: 10px 30px;
+  margin: 20px 10px;
+  cursor: pointer;
+  background-color: white;
+  border: 2px solid #ff69b4;
+  border-radius: 6px;
+}
+
+/* button turns pink when the mouse is over it */
+button:hover {
+  background-color: #ff69b4;
+  color: white;
+}
+
+/* let the running girl show through on the title screen */
+#titleScreen {
+  background-color: rgba(0, 0, 0, 0.45);
+}
+
+/* these buttons only show up once the custom boss is unlocked */
+#customBossButton {
+  display: none;
+}
+
+#titleBossButton {
+  display: none;
+}
+
+#cheatText {
+  font-size: 32px;
+  color: #ffd84a;
+}
+
+#levelButtons button {
+  font-size: 18px;
+  padding: 8px 16px;
+  margin: 8px 5px;
+}
+
+#bossScreen h2 {
+  margin-top: 25px;
+}
+
+#bossPreview {
+  margin: 0 auto;
+  background-color: #2f4f2f;
+  border: 2px solid white;
+}
+
+select {
+  font-size: 18px;
+  margin-right: 15px;
+}
+
+input {
+  width: 60px;
+  height: 30px;
+}

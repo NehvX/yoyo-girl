@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>YoYo-Girl</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- the whole game sits inside this box -->
+  <div id="game">
+
+    <canvas id="canvas" width="800" height="600"></canvas>
+
+    <!-- title screen -->
+    <div id="titleScreen" class="screen">
+      <h1>YoYo-Girl</h1>
+      <p>Run fast. Draw circles. Stop the zombies.</p>
+      <button id="startButton">Start</button>
+      <button id="titleBossButton">Make Custom Boss</button>
+    </div>
+
+    <!-- tutorial screen -->
+    <div id="tutorialScreen" class="screen">
+      <h2>How to Play</h2>
+      <p>Use the Arrow keys or WASD to run. You can also hold the mouse button to run toward the pointer.</p>
+      <p>You are safe inside the blue safe zone.</p>
+      <p>Leave the safe zone and you draw a trace line behind you.</p>
+      <p>Go back into the safe zone to close the trace into a circle.</p>
+      <p>Every zombie inside the circle loses 1 health.</p>
+      <p>If a zombie touches your trace (or you) while you are outside, you restart the level.</p>
+      <p>Zombies attack the safe zone. Pick up med packs (white boxes with a red cross) to repair it.</p>
+      <p>Press R or click Restart at the top to start the level again. Press M to turn the sound on or off.</p>
+      <button id="playButton">Start Level 1</button>
+      <button id="skipButton">Skip</button>
+    </div>
+
+    <!-- used for level complete, game over and the final win screen -->
+    <div id="messageScreen" class="screen">
+      <h2 id="messageTitle">Message</h2>
+      <p id="messageText">Text</p>
+      <button id="messageButton">OK</button>
+      <button id="customBossButton">Make a Custom Boss</button>
+    </div>
+
+    <!-- secret code screen (click the safe zone 7 times) -->
+    <div id="cheatScreen" class="screen">
+      <h2>Secret Code</h2>
+      <p id="cheatInfo">Type the secret code. Press Esc to go back.</p>
+      <p id="cheatText">_</p>
+      <div id="levelButtons"></div>
+    </div>
+
+    <!-- custom boss maker -->
+    <div id="bossScreen" class="screen">
+      <h2>Make Your Own Boss</h2>
+      <canvas id="bossPreview" width="160" height="160"></canvas>
+      <p>Color: <input type="color" id="bossColor" value="#9b2c2c"></p>
+      <p>Health:
+        <select id="bossHealth">
+          <option value="1">1</option>
+          <option value="2">2</option>
+          <option value="3" selected>3</option>
+          <option value="4">4</option>
+        </select>
+        Speed:
+        <select id="bossSpeed">
+          <option value="0.3">Slow</option>
+          <option value="0.5" selected>Medium</option>
+          <option value="0.9">Fast</option>
+        </select>
+      </p>
+      <p>Size:
+        <select id="bossSize">
+          <option value="22">Small</option>
+          <option value="30" selected>Medium</option>
+          <option value="40">Large</option>
+        </select>
+        Helper zombies:
+        <select id="bossHelpers">
+          <option value="0">0</option>
+          <option value="3" selected>3</option>
+          <option value="6">6</option>
+          <option value="10">10</option>
+        </select>
+      </p>
+      <button id="fightButton">Fight!</button>
+      <button id="bossBackButton">Back to Title</button>
+    </div>
+
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>
